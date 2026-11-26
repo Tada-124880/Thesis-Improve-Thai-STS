@@ -1,0 +1,11 @@
+.venv/
+.env
+__pycache__/
+
+# Model checkpoints and experiment tracking (too large for GitHub)
+4_models/runs/
+mlruns/
+*.db
+*.safetensors
+*.pt
+.ipynb_checkpoints/
